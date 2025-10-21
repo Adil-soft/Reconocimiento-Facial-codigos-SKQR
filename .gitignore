@@ -1,0 +1,31 @@
+# Entornos virtuales
+venv/
+.env/
+.venv/
+
+# Archivos de compilación
+__pycache__/
+*.pyc
+*.pyo
+*.spec
+build/
+dist/
+
+# Archivos temporales y de copia
+*.bak
+*.tmp
+*copiadeseguridad*
+*basura*
+*prueba*
+
+# Archivos de sistema
+.DS_Store
+
+# Datos locales o sensibles
+*.json
+*.mp3
+*.wav
+*.gif
+
+# Archivos de configuración personales
+local_settings.py
